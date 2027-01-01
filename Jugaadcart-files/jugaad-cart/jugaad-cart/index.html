@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Jugaad Cart</title>
+<link rel="icon" href="assets/favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><img class="logo" src="assets/logo.png" alt="Jugaad Cart"></header>
+<main id="main" tabindex="-1"><p class="muted">Loading orders…</p></main>
+<nav id="nav" aria-label="Main">
+  <a href="#home">Orders</a><a href="#create">Create</a><a href="#mine">My orders</a><a href="#profile">Profile</a>
+</nav>
+<dialog id="dialog" aria-labelledby="dtext">
+  <p id="dtext"></p>
+  <div class="row"><button class="btn ghost" data-act="no">Go back</button><button class="btn" data-act="yes">Confirm</button></div>
+</dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript>Jugaad Cart needs JavaScript.</noscript>
+<script src="script.js"></script>
+</body>
+</html>
